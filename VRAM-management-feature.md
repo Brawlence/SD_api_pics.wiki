@@ -1,6 +1,6 @@
-The idea is simple: one needs only a single model (LLM or SD) loaded into VRAM any given time.  
+The idea is simple: one needs only a single model (LLM, SD, TTS) loaded into VRAM any given time.  
 
-If this feature is enabled, when a picture is needed, SD-api-pics would automatically:  
+If this feature is enabled, on a picture request, SD-api-pics would automatically:  
 1) unload your language model from VRAM  
 2) ask A1111 to reload last Stable Diffusion checkpoint  
 3) prompt it for an image  
@@ -12,6 +12,10 @@ If this feature is enabled, when a picture is needed, SD-api-pics would automati
 
 Beware that this option uses system resources rather extensively and to be fast it needs at least TWICE AS MUCH RAM as you have VRAM.
 Automatic1111's WebUI by default caches one SD checkpoint used; but even if it did not, OS itself caches files in RAM so if you have enough reloading's fast.
+
 Unloading weights is almost instaneous, re-loading the model usually takes 5-15 seconds depending on your system.  
+
+---
 With this feature, I bet it's possible to run LLaMA-7b-4bits & SD 320x320 on a single GPU with less than 6 Gb VRAM, but no guarantees & that surely would be slow.  
+
 Additional testing is needed.
