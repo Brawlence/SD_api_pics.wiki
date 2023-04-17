@@ -13,7 +13,7 @@ If this feature is enabled, on a picture request, SD-api-pics would automaticall
 Beware that this option uses system resources rather extensively and to be fast it needs at least TWICE AS MUCH RAM as you have REQUIRED VRAM.
 
 <details>
-I.e. if you have 12 Gb VRAM and somewhy you want to juggle all 12 of it, here's what happens:
+Here's what happens:
   
 
 STEP | Init | Textgen Start | Unload LLM | Done | Load SD | Picture gen | Unload SD | Done | Load LLM | Status QUO
