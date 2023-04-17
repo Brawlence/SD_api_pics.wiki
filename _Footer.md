@@ -8,3 +8,4 @@
 
 ### Fixed, request closure:
 * [ooba#533](https://github.com/oobabooga/text-generation-webui/issues/533)
+* [ooba#465](https://github.com/oobabooga/text-generation-webui/issues/465)
