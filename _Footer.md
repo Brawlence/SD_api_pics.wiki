@@ -17,6 +17,7 @@
 * [ooba-pull#1034](https://github.com/oobabooga/text-generation-webui/pull/1034)
 * [ooba-pull#1038](https://github.com/oobabooga/text-generation-webui/pull/1038) (closed, but nice ideas)
 * [pull#3](https://github.com/Brawlence/SD_api_pics/pull/3)
+* [ooba-pull#1358](https://github.com/oobabooga/text-generation-webui/pull/1358]
 
 ### ??? pulls
 * [ooba-pull#1006](https://github.com/oobabooga/text-generation-webui/pull/1006)
