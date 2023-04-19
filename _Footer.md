@@ -7,12 +7,10 @@
 * [ooba#573](https://github.com/oobabooga/text-generation-webui/issues/573)
 
 ### Fixed, request closure:
-* [ooba#533](https://github.com/oobabooga/text-generation-webui/issues/533)
-* [ooba#465](https://github.com/oobabooga/text-generation-webui/issues/465)
 
 ### ???
 * [issue#1](https://github.com/Brawlence/SD_api_pics/issues/1)
-
+* [ooba#1344](https://github.com/oobabooga/text-generation-webui/issues/1344)
 ---
 
 ### Re-review pulls
