@@ -8,6 +8,8 @@
 
 ### Fixed, request closure:
 
+* 
+
 ### ???
 * [issue#1](https://github.com/Brawlence/SD_api_pics/issues/1)
 * [ooba#1344](https://github.com/oobabooga/text-generation-webui/issues/1344)
