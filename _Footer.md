@@ -1,7 +1,7 @@
 # Issues to handle:
 
 ### To fix:
-* [ooba#1316](https://github.com/oobabooga/text-generation-webui/issues/1316)
+* ~~[ooba#1316](https://github.com/oobabooga/text-generation-webui/issues/1316)~~ fixed in [pull#1034](https://github.com/oobabooga/text-generation-webui/pull/1034) and/or [pull#1400](https://github.com/oobabooga/text-generation-webui/pull/1400)
 
 ### Fixed, document:
 * [ooba#573](https://github.com/oobabooga/text-generation-webui/issues/573)
