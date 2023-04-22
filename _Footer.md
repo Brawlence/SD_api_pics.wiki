@@ -1,10 +1,11 @@
 # Issues to handle:
 
 ### To fix:
-* ~~[ooba#1316](https://github.com/oobabooga/text-generation-webui/issues/1316)~~ fixed in [pull#1358](https://github.com/oobabooga/text-generation-webui/pull/1358) and/or [pull#1400](https://github.com/oobabooga/text-generation-webui/pull/1400)
+*
 
 ### Fixed, document:
 * [ooba#573](https://github.com/oobabooga/text-generation-webui/issues/573)
+* [pull#1400](https://github.com/oobabooga/text-generation-webui/pull/1400)
 
 ### Fixed, request closure:
 
