@@ -7,3 +7,6 @@ Functionality:
 
 Refactoring:
 * [Submodule separation](https://github.com/oobabooga/text-generation-webui/pull/1034#issuecomment-1504891848)
+
+Re-visit ideas:
+* [This checklist](https://github.com/oobabooga/text-generation-webui/pull/596#issuecomment-1487585871)
